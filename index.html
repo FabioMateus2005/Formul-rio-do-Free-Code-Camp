@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de Pesquisa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+
+  <!-- Título principal e descrição -->
+  <h1 id="title">   Formulário de Pesquisa</h1>
+  <p id="description">Por favor, preencha este formulário com as informações solicitadas abaixo.</p>
+
+  <!-- Formulário principal -->
+  <form id="survey-form">
+    
+    <!-- Campo Nome -->
+    <label id="name-label" for="name">Nome</label>
+    <input 
+      id="name" 
+      type="text" 
+      placeholder="Digite seu Nome" 
+      required
+    >
+
+    <!-- Campo E-mail -->
+    <label id="email-label" for="email">Email</label>
+    <input 
+      id="email" 
+      type="email" 
+      placeholder="Digite seu Email" 
+      required
+    >
+
+    <!-- Campo Número / Idade -->
+    <label id="number-label" for="number">Idade</label>
+    <input 
+      id="number" 
+      type="number" 
+      min="10" 
+      max="99" 
+      placeholder="Digite sua Idade" 
+      required
+    >
+
+    <!-- Menu Suspenso (Select) -->
+    <p id="description">Qual opção melhor descreve sua função atual?</p>
+    <select id="dropdown" required>
+      <option disabled selected value="">Selecione sua função atual</option>
+      <option value="student">Estudante</option>
+      <option value="job">Trabalho Full Time</option>
+    </select>
+
+    <!-- Botões de Opção Única (Radio) -->
+    <p>Você recomendaria o curso para um amigo?</p>
+    <label for="recomendaria-yes">
+      <input id="recomendaria-yes" type="radio" name="recomendaria" value="sim" checked>
+      Sim
+    </label>
+    <label for="recomendaria-no">
+      <input id="recomendaria-no" type="radio" name="recomendaria" value="nao">
+      Não
+    </label>
+
+    <!-- Caixas de Seleção Múltipla (Checkboxes) -->
+    <p>O que você gostaria de ver melhorado? (Marque todas as opções aplicáveis)</p>
+    <label for="check-front-end">
+      <input 
+        id="check-front-end" 
+        type="checkbox" 
+        value="front-end-projects"
+      >
+      Projetos de Front-end 
+    </label>
+    <label for="check-back-end">
+      <input 
+        id="check-back-end" 
+        type="checkbox" 
+        value="back-end-projects"
+      >
+      Projetos de Back-end
+    </label>
+    <label for="check-data-visualization">
+      <input 
+        id="check-data-visualization" 
+        type="checkbox" 
+        value="data-visualization"
+      >
+   Visualização de Dados
+   </label>
+   <label for="check-challenges">
+      <input 
+        id="check-challenges" 
+        type="checkbox" 
+        value="challenges"
+      >
+   Desafios
+   </label>
+    <label for="check-open-source-community">
+      <input 
+        id="check-open-source-community" 
+        type="checkbox" 
+        value="open-source-community"
+      >
+   Comunidade de Código Aberto
+   </label>
+   <label for="check-gitter-help-rooms">
+      <input 
+        id="check-gitter-help-rooms" 
+        type="checkbox" 
+        value="gitter-help-rooms"
+      >
+   Salas de Ajuda do Gitter
+   </label>
+   <label for="check-videos ">
+      <input 
+        id="check-videos" 
+        type="checkbox" 
+        value="videos"
+      >
+   Vídeos 
+   </label>
+    <label for="check-city-meetups">
+      <input 
+        id="check-city-meetups" 
+        type="checkbox" 
+        value="city-meetups"
+      >
+   Encontros Cidade
+   </label>
+   <label for="check-wiki">
+      <input 
+        id="check-wiki" 
+        type="checkbox" 
+        value="wiki"
+      >
+   Wiki do Projeto
+   </label>
+   <label for="check-forum">
+      <input 
+        id="check-forum" 
+        type="checkbox" 
+        value="forum"
+      >
+   Fórum do Projeto
+   </label>
+   <label for="check-additional-courses">
+      <input 
+        id="check-additional-courses" 
+        type="checkbox" 
+        value="additional-courses"
+      >
+   Cursos Adicionais
+   </label>
+
+
+    <!-- Área de Texto para Comentários (Textarea) -->
+  <p id="description">Algum comentário ou sugestão?</p>
+    <textarea 
+      id="comments" 
+      name="comments" 
+      placeholder="Digite seu comentário aqui..."
+    ></textarea>
+
+    <!-- Botão de Envio (Submit) -->
+    <button id="submit-button" type="submit">Enviar</button>
+
+  </form>
+
+  <p id="success-message" hidden role="status" aria-live="polite"></p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
